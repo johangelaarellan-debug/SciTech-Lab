@@ -1,0 +1,6 @@
+{
+  "name": "SciTech Lab: Ciencia, Investigación y Tecnología en Acción",
+  "description": "Aplicación web progresiva educativa e interactiva para explorar las formas del conocimiento, simular el método científico, operar una casa eco-friendly IoT y resolver retos de gestión empresarial tecnológica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
